@@ -4,6 +4,7 @@ public class Programmer extends Employee{
     Programmer(){
         bonus = 50;
         super("Warsame" , "KM4" , 700);
+        System.out.println("Programmer No-arg Constructor");
     }
     Programmer(String name, String address, double salary , double bonus){
         this.bonus = bonus;
@@ -14,5 +15,9 @@ public class Programmer extends Employee{
         super.display();
         System.out.println("Bonus: " + bonus);
     }
+    void test(){}
 
+    static void main() {
+        Programmer programmer = new Programmer();
+    }
 }

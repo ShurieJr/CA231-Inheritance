@@ -7,7 +7,7 @@ public class TruckDelivery extends Delivery{
     }
 
     double calculateCost(){
-        return distance * 2;
+        return distance * 2;    
     }
 
     //main mehthod
